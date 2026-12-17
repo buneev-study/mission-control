@@ -1,0 +1,8 @@
+Mission Control report
+commit=local
+run=local
+MISSION_NAME=South_Sirius
+CALLSIGN=Denominator
+PR_NUMBER=
+OXYGEN=21
+REACTOR_TEMP=42
